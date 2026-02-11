@@ -1,0 +1,154 @@
+/* Login Page Styles - DARK THEME (Register jaisa) */
+
+/* Body & Main Container */
+body.d-flex {
+  background: #0a0a0a;
+  min-height: 100vh;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin: 0 !important;
+  padding: 20px !important;
+  box-sizing: border-box !important;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+/* Card Styling - Dark Theme */
+.card {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.7);
+  border-color: #444;
+}
+
+/* Form Controls - Dark */
+.form-control {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 10px;
+  padding: 16px 20px;
+  font-size: 16px;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  background: #333;
+  border-color: #6666ff;
+  box-shadow: 0 0 0 0.2rem rgba(102, 102, 255, 0.25);
+  color: #ffffff;
+  outline: none;
+}
+
+.form-control::placeholder {
+  color: #888;
+  opacity: 1;
+}
+
+/* Login Button - Primary Blue (Register jaisa) */
+.btn-primary {
+  background: linear-gradient(135deg, #6666ff 0%, #4444ff 100%);
+  border: none;
+  border-radius: 10px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #5555ee 0%, #3333ee 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(102, 102, 255, 0.4);
+  color: #ffffff;
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+/* Headings */
+h3 {
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 2rem !important;
+}
+
+/* Links */
+a {
+  color: #6666ff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #8888ff;
+  text-decoration: underline;
+}
+
+/* Text */
+.card p {
+  color: #ccc;
+  font-size: 15px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .card {
+    margin: 20px;
+    width: calc(100% - 40px);
+  }
+
+  .form-control {
+    font-size: 18px;
+    padding: 18px 20px;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Utility Classes */
+.text-center {
+  text-align: center !important;
+}
+
+.mb-3 {
+  margin-bottom: 1rem !important;
+}
+
+.shadow {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+}
+
+.w-100 {
+  width: 100% !important;
+}
+
+.vh-100 {
+  height: 100vh !important;
+}
+
+.p-4 {
+  padding: 2rem !important;
+}
+
+/* Input focus glow effect */
+.form-control:focus {
+  box-shadow:
+    0 0 0 0.2rem rgba(102, 102, 255, 0.25),
+    0 0 20px rgba(102, 102, 255, 0.1);
+}

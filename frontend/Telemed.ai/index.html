@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="index.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+  const token = localStorage.getItem("token");
+
+  if (!token) {
+    window.location.href = "index.html";
+  }
+</script>
+
+</head>
+
+<body>
+
+
+<div class="main-container">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary d-none d-lg-block"   style = "box-shadow: 10px 10px 4px rgba(0,0,0,0.1);">
+            <div class="container-fluid">
+                 
+                <div class="d-flex flex-row">
+                    <img src="https://res.cloudinary.com/dcsbnboun/image/upload/luxury_letter_a_logo_design_for_business_or_online_shop_1_b7489f.png" style="width: 9%; height: 2%;" />
+                    <a class="navbar-brand TeleMed-heading" href="#">TeleMed</a>
+                </div>
+                
+                      <div class="navbar-nav ml-auto">
+                        <button class = "text-center mr-2 mt-3 ">
+                           <div class = "d-flex flex-row justify-content-center" style = "border-radius: 5px;   border-color: rgb(153, 197, 238); border-width: 0px;">
+                            <i  class="fa-duotone fa-solid fa-robot mt-2 mr-1" style="font-size:100%; color:
+                            rgb(153, 197, 238);"></i>
+                               <p  style=" font-family: 'Roboto'; font-size: 80%; font-weight: 800; color: rgb(153, 197, 238);">AI Assist</p>    
+                          </div>
+                     </button>
+                     <button class = "text-center mr-2 mt-3 ">
+                           <div class = "d-flex flex-row justify-content-center" style = "border-radius: 5px;   border-color: rgb(153, 197, 238); border-width: 0px;">
+                            <i class="fa-solid fa-folder mt-2 mr-1" style="font-size:100%; color:rgb(153, 197, 238);" ></i>
+                               <p  style=" font-family: 'Roboto'; font-size: 80%; font-weight: 800; color: rgb(153, 197, 238);">AI Assist</p>    
+                          </div>
+                     </button>
+                      <button class = "text-center mr-2 mt-3 ">
+                           <div class = "d-flex flex-row justify-content-center" style = "border-radius: 5px;   border-color: rgb(153, 197, 238); border-width: 0px;">
+                          <i class="fa-duotone fa-solid fa-user mt-2 mr-1" style="font-size:100%; color:rgb(153, 197, 238);" ></i>
+                               <p  style=" font-family: 'Roboto'; font-size: 80%; font-weight: 800; color: rgb(153, 197, 238);">AI Assist</p>    
+                          </div>
+                     </button>
+                          
+
+      
+                        <div>
+                   <svg xmlns="http://www.w3.org/2000/svg" width="35" height="30 " fill="#88878F" class="bi bi-globe mt-3 mr-3 ml-2 mt-4"  style = "box-shadow: 4px 4px 5px rgba(0,0,0,0.2); border-radius:100px;" viewBox="0 0 16 16">
+                    <path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m7.5-6.923c-.67.204-1.335.82-1.887 1.855A8 8 0 0 0 5.145 4H7.5zM4.09 4a9.3 9.3 0 0 1 .64-1.539 7 7 0 0 1 .597-.933A7.03 7.03 0 0 0 2.255 4zm-.582 3.5c.03-.877.138-1.718.312-2.5H1.674a7 7 0 0 0-.656 2.5zM4.847 5a12.5 12.5 0 0 0-.338 2.5H7.5V5zM8.5 5v2.5h2.99a12.5 12.5 0 0 0-.337-2.5zM4.51 8.5a12.5 12.5 0 0 0 .337 2.5H7.5V8.5zm3.99 0V11h2.653c.187-.765.306-1.608.338-2.5zM5.145 12q.208.58.468 1.068c.552 1.035 1.218 1.65 1.887 1.855V12zm.182 2.472a7 7 0 0 1-.597-.933A9.3 9.3 0 0 1 4.09 12H2.255a7 7 0 0 0 3.072 2.472M3.82 11a13.7 13.7 0 0 1-.312-2.5h-2.49c.062.89.291 1.733.656 2.5zm6.853 3.472A7 7 0 0 0 13.745 12H11.91a9.3 9.3 0 0 1-.64 1.539 7 7 0 0 1-.597.933M8.5 12v2.923c.67-.204 1.335-.82 1.887-1.855q.26-.487.468-1.068zm3.68-1h2.146c.365-.767.594-1.61.656-2.5h-2.49a13.7 13.7 0 0 1-.312 2.5m2.802-3.5a7 7 0 0 0-.656-2.5H12.18c.174.782.282 1.623.312 2.5zM11.27 2.461c.247.464.462.98.64 1.539h1.835a7 7 0 0 0-3.072-2.472c.218.284.418.598.597.933M10.855 4a8 8 0 0 0-.468-1.068C9.835 1.897 9.17 1.282 8.5 1.077V4z" />
+                  </svg>
+                        </div>
+                     <div>
+                <div class="btn-group btn-group-toggle mt-3" data-toggle="buttons">
+                    <label  onclick = "convertIntoEnglish()" class=" btn button" style="font-size: 100%;">
+                        <input type="radio" name="options" id="option1" autocomplete="off" checked > En
+                            </label>
+                        <label  onclick = "convertIntoHindi()" class=" btn button" style="font-size: 100%;">
+                            <input type="radio" name="options" id="option2" autocomplete="off" > हिंदी
+                        </label>
+                    </div>
+                        </div>
+                            </div>
+                             </div>
+                               
+                                 </nav>
+         
+        <nav class="navbar navbar-expand-lg  d-lg-none d-block ml-auto" style = "box-shadow: 0px 7px 4px rgba(0,0,0,0.1);">
+            <div class="container-fluid">
+                <div class="d-flex flex-row">
+                    <img src="https://res.cloudinary.com/dcsbnboun/image/upload/luxury_letter_a_logo_design_for_business_or_online_shop_1_b7489f.png" style = "width: 9%;" />
+                    <a class="navbar-brand TeleMed-heading mt-2" href="#">TeleMed</a>
+                </div>
+              <div class="navbar-nav  fixed-bottom d-flex flex-row mbl-navigate justify-content-center">
+                        <button class = "text-center mr-2 mt-3 navigate-button">
+                           <div class = "d-flex flex-row justify-content-center" style = "border-radius: 5px;   border-color: rgb(153, 197, 238); border-width: 0px;">
+                            <i  class="fa-duotone fa-solid fa-robot mt-2 mr-1" style="font-size:100%; color:
+                            rgb(153, 197, 238);"></i>
+                               <p  style=" font-family: 'Roboto'; font-size: 80%; font-weight: 800; color: rgb(153, 197, 238);">AI Assist</p>    
+                          </div>
+                     </button>
+                     <button class = "text-center mr-2 mt-3 navigate-button ">
+                           <div class = "d-flex flex-row justify-content-center" style = "border-radius: 5px;   border-color: rgb(153, 197, 238); border-width: 0px;">
+                            <i class="fa-solid fa-folder mt-2 mr-1" style="font-size:100%; color:rgb(153, 197, 238);" ></i>
+                               <p  style=" font-family: 'Roboto'; font-size: 80%; font-weight: 800; color: rgb(153, 197, 238);">AI Assist</p>    
+                          </div>
+                     </button>
+                      <button class = "text-center mr-2 mt-3  navigate-button">
+                           <div class = "d-flex flex-row justify-content-center" style = "border-radius: 5px;   border-color: rgb(153, 197, 238); border-width: 0px;">
+                          <i class="fa-duotone fa-solid fa-user mt-2 mr-1" style="font-size:100%; color:rgb(153, 197, 238);" ></i>
+                               <p  style=" font-family: 'Roboto'; font-size: 80%; font-weight: 800; color: rgb(153, 197, 238);">AI Assist</p>    
+                          </div>
+                     </button>
+                          
+                     </div>
+      
+                        
+                            <div>
+        <div class="navbar-nav ml-auto">
+            <div class="d-flex flex-row mb-btn">
+                <div>
+                   <svg xmlns="http://www.w3.org/2000/svg" width="35" height="30 " fill="#88878F" class="bi bi-globe mt-2 mr-3" style = "box-shadow: 4px 4px 5px rgba(0,0,0,0.2); border-radius:100px;" viewBox="0 0 16 16">
+                    <path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m7.5-6.923c-.67.204-1.335.82-1.887 1.855A8 8 0 0 0 5.145 4H7.5zM4.09 4a9.3 9.3 0 0 1 .64-1.539 7 7 0 0 1 .597-.933A7.03 7.03 0 0 0 2.255 4zm-.582 3.5c.03-.877.138-1.718.312-2.5H1.674a7 7 0 0 0-.656 2.5zM4.847 5a12.5 12.5 0 0 0-.338 2.5H7.5V5zM8.5 5v2.5h2.99a12.5 12.5 0 0 0-.337-2.5zM4.51 8.5a12.5 12.5 0 0 0 .337 2.5H7.5V8.5zm3.99 0V11h2.653c.187-.765.306-1.608.338-2.5zM5.145 12q.208.58.468 1.068c.552 1.035 1.218 1.65 1.887 1.855V12zm.182 2.472a7 7 0 0 1-.597-.933A9.3 9.3 0 0 1 4.09 12H2.255a7 7 0 0 0 3.072 2.472M3.82 11a13.7 13.7 0 0 1-.312-2.5h-2.49c.062.89.291 1.733.656 2.5zm6.853 3.472A7 7 0 0 0 13.745 12H11.91a9.3 9.3 0 0 1-.64 1.539 7 7 0 0 1-.597.933M8.5 12v2.923c.67-.204 1.335-.82 1.887-1.855q.26-.487.468-1.068zm3.68-1h2.146c.365-.767.594-1.61.656-2.5h-2.49a13.7 13.7 0 0 1-.312 2.5m2.802-3.5a7 7 0 0 0-.656-2.5H12.18c.174.782.282 1.623.312 2.5zM11.27 2.461c.247.464.462.98.64 1.539h1.835a7 7 0 0 0-3.072-2.472c.218.284.418.598.597.933M10.855 4a8 8 0 0 0-.468-1.068C9.835 1.897 9.17 1.282 8.5 1.077V4z" />
+                  </svg>
+                </div>
+
+            <div>
+                <div class="btn-group btn-group-toggle" data-toggle="buttons">
+              <label class="btn button">
+                 <input type="radio" name="options-mobile" onclick="convertIntoEnglish()" checked> En
+          </label>
+             <label class="btn button">
+              <input type="radio" name="options-mobile" onclick="convertIntoHindi()"> हिंदी
+            </label>
+           </div>
+                  
+                  </div>
+                    </div>
+                      </div>
+
+                      <button onclick="logout()">Logout</button>
+
+                      
+
+                           </nav>
+                           </div>
+
+               
+
+               
+  <div>
+    <div class = "bg-container text-center"  id="englishFont">
+            <div class = "d-flex flex-column justify-content-center align-items-center">
+              <img src="https://res.cloudinary.com/dcsbnboun/image/upload/luxury_letter_a_logo_design_for_business_or_online_shop_1_b7489f.png" style="height: 75px;" class = "mt-5"/>
+                 <div class = "d-flex flex-row justify-content-center">
+                 <i class="fa-sharp-duotone fa-solid fa-briefcase-medical mr-3 mt-3" style="font-size: 200%; color: #003366;"></i>
+                     <h1 class ="AI-health-assistant-heading mt-3">AI Health Assistant</h1>
+           </div>
+               <p class="text-center AI-health-assistant-paragraph mb-3">Hello User! Ask me anything about your health</p>
+       
+
+        
+              <div  class = "first-card-container mt-3 mb-3 ">
+                 <div class = "d-flex flex-row justify-content-left">
+                    <i class="fa-duotone fa-solid fa-robot mt-4 ml-4" style="font-size:150%; color:rgb(16, 16, 95);" ></i>
+                       <h1 class = "Ask-Me-heading mt-4 ml-4">Ask Me</h1>
+                        </div>
+                          <p class = "Ask-Me-paragraph ml-4 text-left">Describe symptoms, health problems, or concerns</p>
+                           <div class = "d-flex justify-content-center ">
+                            <input type="text" id="userInput"
+                             class="form-control Ask-Me-input ml-2 mr-2 " 
+                             placeholder="Example: I have headache and fever for 3 days, what should I do?" />
+                         </div>
+                
+             <div class="d-flex justify-content-center ">
+                    <button class = "Analyze-with-AI-button  " id="analyzeButton">
+                        <span>
+                          <i class="fa-duotone fa-solid fa-magnifying-glass mr-3" style="color:gold"></i> </span> Analyze with AI </button>
+                        </div>
+                     </div>
+   
+
+        <div class = "second-card-container mt-5 mb-5 ml-5 mr-5 d-lg-none">
+               <h1 class = "Quick-Questions-heading mb-5  mt-5 ml-5 text-left" >Quick Questions</h1>
+
+               <div class = "d-flex flex-row justify-content-center"> 
+                  <button class = " Quick-Questions-buttons mb-3 ml-2 mr-2 mt-4 Headache-Fever-button" onclick="headacheAndFeverBtm()">
+                     <div class = "d-flex flex-column justify-content-center ">
+                            <i class="fa-slab-press fa-regular fa-heart mt-2" style="color: #C10007; font-size: 150%;"></i>
+                               <p class = "mb-3" style="font-size: 150%;">Headache & Fever</p>
+                               
+                          </div>
+                     </button>
+             
+                   <button class = " Quick-Questions-buttons ml-2 mb-4 mr-3 mt-4 Stomach-Pain-button" onclick="stomachPainBtn()">
+                       <div class = "d-flex flex-column justify-content-center">
+                         <i  class="fa-solid fa-bandage mt-2" style="color: #CA3500; font-size: 150%;"></i>
+                            <p class = "mb-3" style="font-size: 150%;">Stomach Pain</p>
+                         </div>
+                    </button>
+                 </div>
+             
+               <div class = "d-flex flex-row justify-content-center "> 
+                  <button class = " Quick-Questions-buttons mr-2 mb-4 ml-2 mt-2  Medicine-Info-button "onclick ="medicineInfoBtn()"> 
+                     <div class = "d-flex flex-column justify-content-center ">
+                        <i class="fa-solid fa-pills mt-2" style="color: #003366; font-size: 150%;"></i>
+                         <p class = "mb-3" style="font-size: 150%;" >Medicine Info</p>
+                     </div>
+                     
+                  </button>
+             
+                   <button class = " Quick-Questions-buttons ml-2 mb-3 mr-2 mt-2 Diet-Plan-button" onclick="dietPlanBtn()">
+                       <div class = "d-flex flex-column justify-content-center">
+                          <i  class="fa-solid fa-apple-alt mt-2" style="color:  #09f809; font-size: 150%;"></i>
+                           <p class = "mb-3" style="font-size: 150%;">Diet Plan</p>
+                     </div>
+                 </button>
+               </div>
+             
+            </div>
+
+
+        
+        <div class = "second-card-container mt-5 mb-5 d-none d-lg-block p-3">
+               <h1 class = "Quick-Questions-heading mb-5 mt-3 text-left ml-5">Quick Questions</h1>
+
+               <div class = "d-flex flex-row justify-content-center"> 
+                  <button class = " Quick-Questions-buttons mb-3 ml-2 mr-2 Headache-Fever-button" onclick="headacheAndFeverBtm()">
+                     <div class = "d-flex flex-column justify-content-center ">
+                            <i class="fa-slab-press fa-regular fa-heart mt-2" style="color: #C10007; font-size: 150%;"></i>
+                               <p class = "mb-3" style="font-size: 150%;">Headache & Fever</p>    
+                          </div>
+                     </button>
+             
+                   <button class = " Quick-Questions-buttons ml-2 mb-3 mr-2 Stomach-Pain-button" onclick="stomachPainBtn()">
+                       <div class = "d-flex flex-column justify-content-center">
+                          <i  class="fa-solid fa-bandage mt-2" style="color: #CA3500; font-size: 150%;"></i>
+                            <p class = "mb-3" style="font-size: 150%;">Stomach Pain</p>
+                         </div>
+                    </button>
+
+                  <button class = " Quick-Questions-buttons mr-2 mb-3 ml-2 Medicine-Info-button " onclick="medicineInfoBtn()">
+                     <div class = "d-flex flex-column justify-content-center ">
+                        <i class="fa-solid fa-pills mt-2" style="color: #003366; font-size: 150%;"></i>
+                         <p class = "mb-3" style="font-size: 150%;">Medicine Info</p>
+                     </div>
+                  </button>
+             
+              
+                   <button class = " Quick-Questions-buttons ml-2 mb-3 mr-2 Diet-Plan-button" onclick="dietPlanBtn()">
+                       <div class = "d-flex flex-column justify-content-center">
+                          <i  class="fa-solid fa-apple-alt mt-2" style="color:  #09f809; font-size: 150%;"></i>
+                           <p class = "mb-3" style="font-size: 150%;">Diet Plan</p>
+                     </div>
+                 </button>
+               </div>
+             
+            </div>
+        
+         
+            <div class="third-card-container mb-5">
+    <div class="d-flex flex-column justify-content-center align-items-center">
+        <i class="fa-solid fa-arrow-up-from-bracket mt-5 mb-2" style="font-size: 300%; color: #003366;"></i>
+        <h1 class="Upload-Heading mt-3">Upload Medical Report</h1>
+        <p class="Upload-Paragraph">AI will analyze your medical report and explain in simple language</p>
+        
+        <form id="uploadForm" action="/action_page.php" method="post" enctype="multipart/form-data" class="mb-2">
+            <div class="d-flex flex-column justify-content-center align-items-center">
+                <div class="mb-1">
+                    <label for="img" class="mr-2" style="font-size: 150%;">Select image:</label>
+                    <input type="file" id="img" name="img" accept="image/*">
+                </div>
+                
+                <div id="error-message" style="color: red; font-weight: bold; margin-top: 10px; display: none;">
+                    No image uploaded yet! Please select a file.
+                </div>
+
+                <input type="submit" class="btn btn-primary mb-5 mt-3" style="font-size: 100%;" value="Upload Image">
+            </div>
+        </form>
+    </div>
+</div>
+        
+        <div class = "d-lg-none d-block">
+          <div class = "d-flex flex-row ">
+            <div class = "mini-container mr-4 mb-3 mt-0" style="width: 40vw;">
+              <div class = "d-flex flex-row justify-content-center">
+                <i class="fa-solid fa-heart mt-2" style="color:  
+                      #C10007; font-size:30px; background-color: #FFE2E2; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+                     </div>
+                       <h1 class = "mini-container-texts">Symptom Analysis</h1>
+                       </div>
+                  <div class = "mini-container ml-3 mb-3 mt-0" style="width: 40vw;">
+               <div class = "d-flex flex-row justify-content-center">
+             <i class="fa-solid fa-pills mt-2" style="color:  #CA3500; font-size:30px; background-color: #FFE2E2; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+           </div>
+         <h1 class="mini-container-texts">Medicine Info</h1>
+       </div>
+    </div>
+        
+       <div class = "d-flex flex-row ">
+          <div class = "mini-container mr-4 mb-5 mt-1" style="width: 40vw;">
+            <div class = "d-flex flex-row justify-content-center">
+                <i class="fa-solid fa-apple-alt mt-2" style="color:  #09f809; 
+                   font-size:30px; background-color: #b9ee7b9d; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+                  </div>
+                 <h1 class = "mini-container-texts">Diet Plan</h1>
+            </div>
+
+         <div class = "mini-container ml-3 mb-5 mt-1" style="width: 40vw;">
+             <div class = "d-flex flex-row justify-content-center">
+                <i class="fa-solid fa-calendar-alt mt-2" style="color:  #003366;; 
+                   font-size:30px; background-color: #DBFCE7; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+               </div>
+            <h1 class = "mini-container-texts">Daily Routine</h1>
+       </div>
+      </div>
+    </div>
+
+              <div class = " d-none d-lg-block last-analysis-container mb-5">
+                 <div class = "d-flex flex-row ml-auto mb-5">
+                    <div class = "mini-container  mb-5" style="width: 20vw">
+                          <div class = "d-flex flex-row justify-content-center">
+                             <i class="fa-solid fa-heart mt-2  " style="color:  #C10007;
+                                font-size:30px; background-color: #FFE2E2; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+                            </div>
+                         <h1 class = "mini-container-texts ">Symptom Analysis</h1>
+                       </div>
+                
+               <div class = "mini-container  mb-5 " style="width:20vw;">
+                    <div class = "d-flex flex-row justify-content-center">
+                          <i class="fa-solid fa-pills mt-2 " style="color:  #CA3500; font-size:30px; background-color: #FFE2E2; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+                          </div>
+                            <h1 class="mini-container-texts">Medicine Info</h1>
+                      </div>
+    
+       <div class = "mini-container  mb-5 pb-2 " style="width: 20vw;">
+            <div class = "d-flex flex-row justify-content-center">
+                <i class="fa-solid fa-apple-alt mt-2 " style="color:  #09f809; font-size:30px; background-color: #FFEDD4; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+              </div>
+            <h1 class = "mini-container-texts">Diet Plan</h1>
+       </div>
+     
+        <div class = "mini-container mb-5" style="width: 20vw ">
+                <div class = "d-flex flex-row justify-content-center">
+                   <i class="fa-solid fa-calendar-alt mt-2 " style="color:  #003366;; font-size:30px; background-color: #DBFCE7; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+                </div>
+             <h1 class = "mini-container-texts">Daily Routine</h1>
+        
+       </div>
+    </div>
+    
+    </div>
+       </div>
+         </div>
+
+
+
+
+    
+
+    <div class = "bg-container " id = "hindiFont" >
+
+            <div class = "d-flex flex-column justify-content-center align-items-center">
+              <img src="https://res.cloudinary.com/dcsbnboun/image/upload/luxury_letter_a_logo_design_for_business_or_online_shop_1_b7489f.png" style="width: 8%; margin-top: 50px;" />
+                 <div class = "d-flex flex-row justify-content-center">
+                 <i class="fa-sharp-duotone fa-solid fa-briefcase-medical mr-3 mt-5" style="font-size: 200%; color: #003366;"></i>
+                     <h1 class ="AI-health-assistant-heading mt-5">AI स्वास्थ्य सहायक</h1>
+           </div>
+               <p class="text-center AI-health-assistant-paragraph ">नमस्ते उपयोगकर्ता! अपने स्वास्थ्य के बारे में मुझसे कुछ भी पूछें</p>
+       
+
+        
+              <div  class = "first-card-container mt-3 mb-3 mt-5">
+                 <div class = "d-flex flex-row justify-content-left">
+                    <i class="fa-duotone fa-solid fa-robot mt-4 ml-4" style="font-size:150%; color:rgb(16, 16, 95);" ></i>
+                       <h1 class = "Ask-Me-heading mt-4 ml-4">मुझसे पूछें</h1>
+                        </div>
+                          <p class = "Ask-Me-paragraph ml-4">लक्षण, स्वास्थ्य समस्याएं, या चिंताएं बताएं</p>
+                           <div class = "d-flex justify-content-center">
+                            <input type="text" id = "userHindiInput" class="form-control Ask-Me-input ml-2 mr-2 " 
+                             placeholder="उदाहरण: मुझे 3 दिनों से सिरदर्द और बुखार है, मुझे क्या करना चाहिए?" />
+                         </div>
+                
+             <div class="d-flex justify-content-center mb-3">
+                    <button class = "Analyze-with-AI-button  ">
+                        <span>
+                           <i class="fa-duotone fa-solid fa-magnifying-glass mr-3" style="color:gold"></i> </span> Analyze with AI </button>
+                        </div>
+                     </div>
+   
+
+        <div class = "second-card-container mt-5 mb-5 d-lg-none">
+               <h1 class = "Quick-Questions-heading mb-3  mt-5 ml-5">त्वरित प्रश्न</h1>
+
+               <div class = "d-flex flex-row justify-content-center"> 
+                  <button class = " Quick-Questions-buttons mb-3 ml-2 mr-2 mt-4 Headache-Fever-button" onclick="headacheAndFeverSecBtn()">
+                     <div class = "d-flex flex-column justify-content-center ">
+                            <i class="fa-slab-press fa-regular fa-heart mt-2" style="color: #C10007; font-size: 150%;"></i>
+                               <p class = "mb-3" style="font-size: 150%;">सिरदर्द और बुखार</p>
+                               
+                          </div>
+                     </button>
+             
+                   <button class = " Quick-Questions-buttons ml-2 mb-4 mr-3 mt-4 Stomach-Pain-button" onclick="stomachPainSecBtn()">
+                       <div class = "d-flex flex-column justify-content-center">
+                         <i  class="fa-solid fa-bandage mt-2" style="color: #CA3500; font-size: 150%;"></i>
+                            <p class = "mb-3" style="font-size: 150%;">पेट दर्द</p>
+                         </div>
+                    </button>
+                 </div>
+             
+               <div class = "d-flex flex-row justify-content-center "> 
+                  <button class = " Quick-Questions-buttons mr-2 mb-4 ml-2 mt-2  Medicine-Info-button" onclick="medicineInfoSecBtn()">
+                     <div class = "d-flex flex-column justify-content-center ">
+                        <i class="fa-solid fa-pills mt-2" style="color: #003366; font-size: 150;"></i>
+                         <p class = "mb-3" style="font-size: 150%;" >दवाइयाँ के बारे में जानकारी</p>
+                     </div>
+                     
+                  </button>
+             
+                   <button class = " Quick-Questions-buttons ml-2 mb-3 mr-2 mt-2 Diet-Plan-button" onclick="dietPlanSecBtn()">
+                       <div class = "d-flex flex-column justify-content-center">
+                          <i  class="fa-solid fa-apple-alt mt-2" style="color:  #09f809; font-size: 150%;"></i>
+                           <p class = "mb-3" style="font-size: 150%;">आहार योजना</p>
+                     </div>
+                 </button>
+               </div>
+             
+            </div>
+
+
+        
+        <div class = "second-card-container mt-5 mb-5 d-none d-lg-block">
+               <h1 class = "Quick-Questions-heading mb-3 mt-3">त्वरित प्रश्न</h1>
+
+               <div class = "d-flex flex-row justify-content-center"> 
+                  <button class = " Quick-Questions-buttons mb-3 ml-2 mr-2 Headache-Fever-button">
+                     <div class = "d-flex flex-column justify-content-center ">
+                            <i class="fa-slab-press fa-regular fa-heart mt-2" style="color: #C10007; font-size: 150%;"></i>
+                               <p class = "mb-3" style="font-size: 150%;">सिरदर्द और बुखार</p>    
+                          </div>
+                     </button>
+             
+                   <button class = " Quick-Questions-buttons ml-2 mb-3 mr-2 Stomach-Pain-button">
+                       <div class = "d-flex flex-column justify-content-center">
+                          <i  class="fa-solid fa-bandage mt-2" style="color: #CA3500; font-size: 150%;"></i>
+                            <p class = "mb-3" style="font-size: 150%;">पेट दर्द</p>
+                         </div>
+                    </button>
+
+                  <button class = " Quick-Questions-buttons mr-2 mb-3 ml-2 Medicine-Info-button " >
+                     <div class = "d-flex flex-column justify-content-center ">
+                        <i class="fa-solid fa-pills mt-2" style="color: #003366; font-size: 150%;"></i>
+                         <p class = "mb-3" style="font-size: 150%;">दवाइयाँ के बारे में जानकारी</p>
+                     </div>
+                  </button>
+             
+              
+                   <button class = " Quick-Questions-buttons ml-2 mb-3 mr-2 Diet-Plan-button">
+                       <div class = "d-flex flex-column justify-content-center" >
+                          <i  class="fa-solid fa-apple-alt mt-2" style="color:  #09f809; font-size: 150%;"></i>
+                           <p class = "mb-3" style="font-size: 150%;">आहार योजना</p>
+                     </div>
+                 </button>
+               </div>
+             
+            </div>
+        
+         
+            <div class="third-card-container mb-5  ">
+                <div class = "d-flex flex-column justify-content-center align-items-center">
+                     <i class="fa-solid fa-arrow-up-from-bracket mt-5 mb-2 " style="font-size:300% ; color: #003366;"></i>
+                       <h1 class = "  Upload-Heading  mt-3">मेडिकल रिपोर्ट अपलोड करें</h1>
+                         <p class = "Upload-Paragraph">AI आपकी मेडिकल रिपोर्ट को समझेगा और सरल भाषा में समझाएगा</p>
+                            <form action="/action_page.php" method="post" enctype="multipart/form-data" class = "mb-2">
+                             <div class = "d-flex flex-column justify-content-center align-items-center">
+                        <div class = "mb-1">
+                     <label for="img" class = "mr-2" style="font-size: 150%">छवि चुनें:</label>
+                <input type="file"  id="img" name="img" accept="image/*">
+            </div>
+        <input type="submit" class = "btn btn-primary mb-5 mt-3 " style="font-size: 150%;" value="अपलोड करें">
+     </form>
+
+                </div>
+            </div>
+        </div>
+        
+        
+        <div class = "d-lg-none">
+          <div class = "d-flex flex-row ">
+            <div class = "mini-container mr-4" style="width: 40vw;">
+              <div class = "d-flex flex-row justify-content-center">
+                <i class="fa-solid fa-heart mt-2" style="color:  
+                      #C10007; font-size:30px; background-color: #FFE2E2; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+                     </div>
+                       <h1 class = "mini-container-texts">लक्षण विश्लेषण</h1>
+                       </div>
+                  <div class = "mini-container ml-3" style="width: 40vw;">
+               <div class = "d-flex flex-row justify-content-center">
+             <i class="fa-solid fa-pills mt-2" style="color:  #CA3500; font-size:30px; background-color: #FFE2E2; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+           </div>
+         <h1 class="mini-container-texts">दवाइयाँ के बारे में जानकारी</h1>
+       </div>
+    </div>
+        
+       <div class = "d-flex flex-row ">
+          <div class = "mini-container mr-4" style="width: 40vw;">
+            <div class = "d-flex flex-row justify-content-center">
+                <i class="fa-solid fa-apple-alt mt-2" style="color:  #09f809; 
+                   font-size:30px; background-color: #b9ee7b9d; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+                  </div>
+                 <h1 class = "mini-container-texts">आहार योजना</h1>
+            </div>
+
+         <div class = "mini-container ml-3" style="width: 40vw;">
+             <div class = "d-flex flex-row justify-content-center">
+                <i class="fa-solid fa-calendar-alt mt-2" style="color:  #003366;; 
+                   font-size:30px; background-color: #DBFCE7; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+               </div>
+            <h1 class = "mini-container-texts">दिनचर्या</h1>
+       </div>
+      </div>
+    </div>
+
+              <div class = " d-md-none d-lg-block mb-5">
+                 <div class = "d-flex flex-row ">
+                    <div class = "mini-container mr-4 " style="width: 20vw;">
+                          <div class = "d-flex flex-row justify-content-center">
+                             <i class="fa-solid fa-heart mt-2 " style="color:  #C10007;
+                                font-size:30px; background-color: #FFE2E2; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+                            </div>
+                         <h1 class = "mini-container-texts">लक्षण विश्लेषण</h1>
+                       </div>
+                
+               <div class = "mini-container ml-3" style="width: 20vw;">
+                    <div class = "d-flex flex-row justify-content-center">
+                          <i class="fa-solid fa-pills mt-2" style="color:  #CA3500; font-size:30px; background-color: #FFE2E2; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+                          </div>
+                            <h1 class="mini-container-texts">दवाइयाँ के बारे में जानकारी</h1>
+                      </div>
+    
+       <div class = "mini-container mr-4" style="width: 20vw;">
+            <div class = "d-flex flex-row justify-content-center">
+                <i class="fa-solid fa-apple-alt mt-2" style="color:  #09f809; font-size:30px; background-color: #FFEDD4; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+              </div>
+            <h1 class = "mini-container-texts">आहार योजना</h1>
+       </div>
+     
+        <div class = "mini-container ml-3" style="width: 20vw;">
+                <div class = "d-flex flex-row justify-content-center">
+                   <i class="fa-solid fa-calendar-alt mt-2" style="color:  #003366;; font-size:30px; background-color: #DBFCE7; border-radius: 100%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;"  ></i>
+                </div>
+             <h1 class = "mini-container-texts">दिनचर्या</h1>
+        
+       </div>
+    </div>
+    
+    </div>
+       </div>
+         </div>
+
+
+</div>
+
+    
+  
+
+
+     <script>
+      let userInputElement = document.getElementById("userInput");
+      let userHindiInputElement = document.getElementById("userHindiInput");
+
+      function convertIntoHindi() {
+       document.getElementById("englishFont").style.display = "none";
+        document.getElementById("hindiFont").style.display = "block";
+
+      
+
+}    
+    function convertIntoEnglish() {
+    document.getElementById("hindiFont").style.display = "none";
+    document.getElementById("englishFont").style.display = "block";
+
+       
+    
+}   
+     function headacheAndFeverBtm() {
+        userInputElement.value = "Headache and Fever";
+}
+      function stomachPainBtn() {
+          userInputElement.value = "Stomach Pain";
+}      
+      function medicineInfoBtn() {
+          userInputElement.value = "Medicine Info";       
+}
+          function dietPlanBtn() {
+              userInputElement.value = "Diet Plan";
+
+}
+      function headacheAndFeverSecBtn() {
+         userHindiInputElement.value = "सिरदर्द और बुखार";
+}
+      function stomachPainSecBtn() {
+          userHindiInputElement.value = "पेट दर्द";
+}
+      function medicineInfoSecBtn() {
+          userHindiInputElement.value = "दवाइयाँ के बारे में जानकारी";
+}  
+          function dietPlanSecBtn() {
+              userHindiInputElement.value = "आहार योजना";
+}
+   document.getElementById('uploadForm').addEventListener('submit', function(event) {
+    const fileInput = document.getElementById('img');
+    const errorMessage = document.getElementById('error-message');
+
+    // Check if any file is selected
+    if (fileInput.files.length === 0) {
+        // 1. Stop the form from submitting to the server
+        event.preventDefault(); 
+        
+        // 2. Show the red message
+        errorMessage.style.display = 'block';
+        
+        // Optional: Add a subtle shake effect or alert
+        console.log("Validation failed: No file selected.");
+    } else {
+        // Hide the message if they finally selected something
+        errorMessage.style.display = 'none';
+    }
+});
+
+// Optional: Hide the error message as soon as the user selects a file
+document.getElementById('img').addEventListener('change', function() {
+    if (this.files.length > 0) {
+        document.getElementById('error-message').style.display = 'none';
+    }
+});
+   document.getElementById('analyzeBtn').addEventListener('click', function() {
+    // 1. Get the input element and its value
+    const userInput = document.getElementById('userInput');
+    const value = userInput.value.trim();
+
+    // 2. Check if the value is empty
+    if (value === "") {
+        // 3. Show the alert message
+        alert("Please describe your symptoms or concerns before analyzing.");
+        
+        // Optional: Highlight the box so the user knows where to type
+        userInput.style.borderColor = "red";
+        userInput.focus();
+    } else {
+        // Clear red border if they fixed it
+        userInput.style.borderColor = "";
+        
+        // Proceed with AI Analysis
+        console.log("Analyzing: " + value);
+        // Add your AI logic here (e.g., calling an API)
+    }
+});
+       </script>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

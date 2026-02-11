@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+.main-container{
+    background-color: white;
+    margin: 0%;
+    padding: 0%;
+    
+}
+.button{
+    background-color: hsl(220, 14%, 96%);
+    border-radius: 4px;
+    font-size: 150%;
+    font-family: "Roboto";
+    font-weight: 300;
+    box-shadow: 10px 10px 10px 1px #9f9fa5;
+    
+
+}
+.mbl-navigate{
+    background-color: white;
+    width: 100vw;
+}
+
+.navigate-button{
+    height: 50px;
+    width: 120px;
+    margin-left: 10px;
+    margin-bottom: 5px;
+    border-radius: 15px;
+    margin-top: 0px;
+}
+.btn-group{
+    padding-top: 0px;
+    margin: 0%;
+}
+.TeleMed-heading{
+    font-family: "Roboto";
+    font-size: 180%;
+    color: black;
+    margin-left: 10px;
+
+}
+
+.mbl-nav{
+    padding: 0px;
+    margin: 0px;
+   height: 25vh;
+}
+.bg-container{
+    height:98vh;
+    background-size: cover;
+    background-image: linear-gradient(to right, #F0F7FF, 
+#F4F9FF, #F6F9FF, #FCFDFF, #FEFEFF);
+    
+  
+
+}
+.AI-health-assistant-heading{
+    font-family: "Roboto";
+    font-size: 180%;
+    color: #6371AD;
+    margin-top: 2px;
+    font-weight: 500;
+
+}
+.AI-health-assistant-paragraph{
+    font-family: "Roboto";
+    font-size: 120%;
+    color: #AFB0B5;
+    margin-top: 2px;
+    text-align: center;
+   
+}
+.first-card-container{
+    height: auto;
+    width:85vw;
+    border-style: solid;
+    border-width: 3px;
+    background-color:#F0FAFB;
+    border-color:#BEDBFF;
+    border-radius: 8px;
+    box-shadow: 10px 10px 10px #E6E9F2
+
+}
+.Ask-Me-heading{
+    font-family: "Roboto";
+    font-size: 130%;
+    color: #4F5659;
+    font-weight: 200;
+    padding-bottom: 10px;
+    
+    
+}
+.Ask-Me-input{
+    width: 90%;
+    height: 70%;
+    border-radius: 8px;
+    border-width: 0px;
+    margin-top: 2px;
+    margin-bottom: 20px;
+    font-size: 18px;
+    padding: 7px;
+   
+}
+.Ask-Me-paragraph{
+    font-family: "Roboto";
+    font-size: 130%;
+    color: #B5B9C2;
+    margin-top: 0px;
+    font-weight: 400;
+    padding-bottom: 10px;
+    
+}
+.Analyze-with-AI-button{
+    background-image: linear-gradient(to right, #0072E0,#0086BB,#009788,#00A068,#00A44F);
+    border-radius: 4px;
+    font-size: 110%;
+    font-family: "Roboto";
+    font-weight: 300;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    color: white;
+    width:90%;
+    height:45px;
+    border-width: 0px;
+
+
+
+    
+}
+.second-card-container{
+    height: auto;
+    width:90vw;
+    border-width: 0px;
+    background-color:#FFFFFF;
+    margin-top: 30px;
+    border-radius: 8px;
+    box-shadow: 10px 10px 10px 10px #D7D8D7
+}  
+.Quick-Questions-heading{
+    font-family: "Roboto";
+    color: #0A0A0A;
+    font-weight: 200;
+    font-size: 150%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.Quick-Questions-buttons{
+    height:120px;
+    width:40vw;
+    border-radius: 8px;
+    border-width:0px;
+    align-items: center;
+}
+.Headache-Fever-button{
+    background-color: #FFE2E2;
+    font-family: "Roboto"; 
+    color:#C10007;
+    
+
+}
+.Stomach-Pain-button{
+    background-color: #FFEDD4;
+    font-family: "Roboto"; 
+    color: #CA3500;
+    
+}
+.Medicine-Info-button{
+    background-color: #DBEAFE;
+    font-family: "Roboto"; 
+    color: #003366;
+    
+}
+.Diet-Plan-button{
+    background-color:#DBFCE7;
+    font-family: "Roboto"; 
+    color: #09f809;
+    
+    
+}
+.third-card-container{
+    height: auto;
+    width:90vw;
+    border-style: dashed;
+    border-width: 5px;
+    background-color:#FFFFFF;
+    border-color:#8EC5FF;
+    border-radius: 8px;
+    box-shadow: 10px 10px 10px 10px #D7D8D7
+}
+.Upload-Heading {
+    font-family: "Roboto";
+    font-size: 150%;
+    color: #0A0A0A;
+    font-weight: 200;
+    margin-top: 10px;
+}
+.Upload-Paragraph{
+    font-family: "Roboto";
+    font-size: 170%;
+    color:#7185B6;
+    font-weight: 400;
+    margin-top: 10px;
+    text-align: center;
+}
+.mini-container{
+    width:38vw;
+    height: auto;
+    text-align: center;
+    border-style: solid;
+    border-width: 3px;
+    background-color:rgb(255, 255, 255);
+    border-color:#E3E7E4;
+    margin-top: 30px;
+    border-radius: 8px;
+    margin-right: 30px;
+    margin-bottom: 10px;
+    box-shadow: 10px 10px 10px #D7D8D7
+    
+   
+
+}
+.mini-container-texts{
+    font-size: 80%;
+    font-family: "Roboto";
+    font-weight: 100;
+    color: #0A0A0A;
+    padding-top: 8px;
+    padding-bottom: 15px;
+    
+}
+
+.last-analysis-container{
+    margin-bottom: 50px;
+}
+#hindiFont {
+    display: none;
+}
